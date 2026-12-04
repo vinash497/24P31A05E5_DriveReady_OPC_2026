@@ -811,6 +811,3 @@ By combining LangGraph orchestration, deterministic routing, structured validati
 
 ---
 
-⭐ If you find this project interesting, consider giving the repository a star!
-
-**Built as part of the Agentic AI Learning Series – Day 8.**
